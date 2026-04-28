@@ -1,0 +1,87 @@
+{
+  "name": "Beauty & Skincare",
+  "description": "Elegant, soft tones for cosmetics, skincare, and beauty products. Emphasizes transformation and results.",
+  "version": "1.0",
+  "author": "FlashAd",
+  "resolution": {"width": 1080, "height": 1920},
+  "fps": 30,
+
+  "scenes": [
+    {
+      "type": "hook",
+      "duration": 4.0,
+      "defaults": {
+        "bg_top": [60, 30, 55],
+        "bg_bottom": [30, 15, 35],
+        "question": "你敢素颜出门吗？",
+        "subtitle": "28天，让皮肤自己说话",
+        "hint": "美容编辑私藏的宝藏好物",
+        "question_size": 68,
+        "sub_size": 40,
+        "hint_size": 50
+      }
+    },
+    {
+      "type": "product",
+      "duration": 7.0,
+      "defaults": {
+        "bg_top": [40, 20, 40],
+        "bg_bottom": [20, 10, 25],
+        "name": "产品名称",
+        "tagline": "温和 · 有效 · 不刺激",
+        "features": [
+          "敏感肌可用 · 零致敏配方",
+          "28天淡化细纹 · 紧致提亮",
+          "早晚各一次 · 轻松养成好皮肤"
+        ],
+        "name_size": 64,
+        "tag_size": 36,
+        "feat_size": 30
+      }
+    },
+    {
+      "type": "benefits",
+      "duration": 7.0,
+      "defaults": {
+        "bg_top": [55, 25, 45],
+        "bg_bottom": [25, 15, 30],
+        "title": "它的不一样在哪里？",
+        "cards": [
+          {"title": "贵妇成分", "desc": "含高浓度玻尿酸和烟酰胺，大牌同款核心成分"},
+          {"title": "轻盈质地", "desc": "一抹化水，不粘腻不搓泥，油皮也能用"},
+          {"title": "肉眼可见", "desc": "坚持28天，肤色亮了、毛孔细了、朋友问了"}
+        ],
+        "title_size": 52,
+        "card_title_size": 42,
+        "card_body_size": 34
+      }
+    },
+    {
+      "type": "cta",
+      "duration": 6.0,
+      "defaults": {
+        "bg_top": [35, 15, 30],
+        "bg_bottom": [15, 5, 12],
+        "badge": "新品首发",
+        "original_price": "¥398",
+        "price": "¥198",
+        "cta": "点击下方购物车 立刻变美",
+        "cta_size": 58,
+        "price_size": 72,
+        "small_size": 32
+      }
+    },
+    {
+      "type": "outro",
+      "duration": 3.0,
+      "defaults": {
+        "bg_top": [25, 10, 22],
+        "bg_bottom": [10, 4, 10],
+        "brand": "品牌名称",
+        "info": "30天无理由退换 · 放心下单",
+        "brand_size": 66,
+        "info_size": 34
+      }
+    }
+  ]
+}

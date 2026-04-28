@@ -1,0 +1,87 @@
+{
+  "name": "Health Supplement",
+  "description": "Trust-building format for vitamins, supplements, and health products. Clean, clinical feel with evidence-based messaging.",
+  "version": "1.0",
+  "author": "FlashAd",
+  "resolution": {"width": 1080, "height": 1920},
+  "fps": 30,
+
+  "scenes": [
+    {
+      "type": "hook",
+      "duration": 4.0,
+      "defaults": {
+        "bg_top": [5, 15, 30],
+        "bg_bottom": [25, 55, 85],
+        "question": "身体发出的信号，你收到了吗？",
+        "subtitle": "眼睛酸胀 · 心慌气短 · 睡眠不好",
+        "hint": "你需要一种从内到外的守护",
+        "question_size": 62,
+        "sub_size": 40,
+        "hint_size": 50
+      }
+    },
+    {
+      "type": "product",
+      "duration": 7.0,
+      "defaults": {
+        "bg_top": [15, 25, 50],
+        "bg_bottom": [8, 15, 35],
+        "name": "产品名称",
+        "tagline": "高含量核心成分 · 呵护心脑眼",
+        "features": [
+          "天然提取物 · 安全无药物依赖",
+          "每日一片 · 轻松养护不断档",
+          "科学配方 · 专业机构检测认证"
+        ],
+        "name_size": 62,
+        "tag_size": 36,
+        "feat_size": 30
+      }
+    },
+    {
+      "type": "benefits",
+      "duration": 7.0,
+      "defaults": {
+        "bg_top": [30, 50, 75],
+        "bg_bottom": [15, 25, 45],
+        "title": "为什么选择它？",
+        "cards": [
+          {"title": "高含量", "desc": "每片核心成分含量是同类产品的2-3倍，效果更明显"},
+          {"title": "易吸收", "desc": "采用先进提取工艺，人体吸收率高，不浪费每一分营养"},
+          {"title": "有保障", "desc": "通过国家权威检测，GMP标准生产，品质可追溯"}
+        ],
+        "title_size": 52,
+        "card_title_size": 42,
+        "card_body_size": 34
+      }
+    },
+    {
+      "type": "cta",
+      "duration": 6.0,
+      "defaults": {
+        "bg_top": [10, 20, 40],
+        "bg_bottom": [4, 10, 22],
+        "badge": "限时优惠",
+        "original_price": "¥298",
+        "price": "¥128",
+        "cta": "点击下方购物车 立即购买",
+        "cta_size": 58,
+        "price_size": 72,
+        "small_size": 32
+      }
+    },
+    {
+      "type": "outro",
+      "duration": 3.0,
+      "defaults": {
+        "bg_top": [8, 15, 28],
+        "bg_bottom": [3, 8, 15],
+        "brand": "品牌名称",
+        "info": "正品保证 · 七天无理由",
+        "brand_size": 66,
+        "info_size": 34
+      }
+    }
+  ]
+}

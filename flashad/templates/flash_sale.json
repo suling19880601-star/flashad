@@ -1,0 +1,87 @@
+{
+  "name": "Flash Sale",
+  "description": "Urgency-driven format for time-limited offers. Red/black color scheme, countdown energy, price-focused.",
+  "version": "1.0",
+  "author": "FlashAd",
+  "resolution": {"width": 1080, "height": 1920},
+  "fps": 30,
+
+  "scenes": [
+    {
+      "type": "hook",
+      "duration": 3.0,
+      "defaults": {
+        "bg_top": [80, 10, 10],
+        "bg_bottom": [40, 5, 5],
+        "question": "手慢无！！！",
+        "subtitle": "库存告急 · 最后100件",
+        "hint": "错过今天再等一年",
+        "question_size": 78,
+        "sub_size": 44,
+        "hint_size": 52
+      }
+    },
+    {
+      "type": "product",
+      "duration": 5.5,
+      "defaults": {
+        "bg_top": [60, 15, 15],
+        "bg_bottom": [30, 8, 8],
+        "name": "产品名称",
+        "tagline": "今天不买 · 明天后悔",
+        "features": [
+          "年度最低价 · 买贵退差价",
+          "限时特惠 · 错过再无",
+          "库存实时减少中..."
+        ],
+        "name_size": 64,
+        "tag_size": 38,
+        "feat_size": 32
+      }
+    },
+    {
+      "type": "benefits",
+      "duration": 5.0,
+      "defaults": {
+        "bg_top": [70, 15, 10],
+        "bg_bottom": [40, 8, 5],
+        "title": "为什么必须今天买？",
+        "cards": [
+          {"title": "全年最低", "desc": "价格比双十一还低，错过只能等明年"},
+          {"title": "赠品加码", "desc": "今天下单买一送三，赠品价值超正装"},
+          {"title": "卖完即止", "desc": "仅剩最后100件，随时可能下架"}
+        ],
+        "title_size": 52,
+        "card_title_size": 42,
+        "card_body_size": 32
+      }
+    },
+    {
+      "type": "cta",
+      "duration": 5.0,
+      "defaults": {
+        "bg_top": [80, 8, 8],
+        "bg_bottom": [40, 4, 4],
+        "badge": "即将售罄",
+        "original_price": "¥598",
+        "price": "¥99",
+        "cta": "立即抢购 · 库存不等人",
+        "cta_size": 60,
+        "price_size": 76,
+        "small_size": 34
+      }
+    },
+    {
+      "type": "outro",
+      "duration": 2.0,
+      "defaults": {
+        "bg_top": [60, 8, 8],
+        "bg_bottom": [30, 4, 4],
+        "brand": "品牌名称",
+        "info": "手慢无 · 马上点击下单",
+        "brand_size": 64,
+        "info_size": 34
+      }
+    }
+  ]
+}

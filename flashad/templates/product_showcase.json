@@ -1,0 +1,87 @@
+{
+  "name": "Product Showcase",
+  "description": "Classic e-commerce format: hook -> product -> benefits -> CTA. Best for single product promotion.",
+  "version": "1.0",
+  "author": "FlashAd",
+  "resolution": {"width": 1080, "height": 1920},
+  "fps": 30,
+
+  "scenes": [
+    {
+      "type": "hook",
+      "duration": 4.0,
+      "defaults": {
+        "bg_top": [5, 10, 45],
+        "bg_bottom": [25, 45, 95],
+        "question": "每天盯着屏幕，超过8小时？",
+        "subtitle": "你的身体需要被看见",
+        "hint": "一种天然的方式，正在被越来越多人选择",
+        "question_size": 68,
+        "sub_size": 42,
+        "hint_size": 52
+      }
+    },
+    {
+      "type": "product",
+      "duration": 7.0,
+      "defaults": {
+        "bg_top": [15, 20, 55],
+        "bg_bottom": [10, 15, 40],
+        "name": "产品名称",
+        "tagline": "高浓度精华 · 天然安全",
+        "features": [
+          "天然提取 · 无添加负担",
+          "每日一次 · 轻松养护",
+          "科学配比 · 效果更佳"
+        ],
+        "name_size": 64,
+        "tag_size": 36,
+        "feat_size": 30
+      }
+    },
+    {
+      "type": "benefits",
+      "duration": 7.0,
+      "defaults": {
+        "bg_top": [50, 20, 70],
+        "bg_bottom": [20, 40, 80],
+        "title": "为什么选择这个产品？",
+        "cards": [
+          {"title": "成分优势", "desc": "精选核心成分，含量高于行业标准，抗氧化效果显著"},
+          {"title": "科学验证", "desc": "经过严格测试，配方安全可靠，适合长期使用"},
+          {"title": "用户口碑", "desc": "数万用户真实反馈，效果看得见，复购率高"}
+        ],
+        "title_size": 52,
+        "card_title_size": 42,
+        "card_body_size": 34
+      }
+    },
+    {
+      "type": "cta",
+      "duration": 6.0,
+      "defaults": {
+        "bg_top": [10, 15, 40],
+        "bg_bottom": [5, 8, 25],
+        "badge": "限时优惠",
+        "original_price": "¥298",
+        "price": "¥128",
+        "cta": "点击下方购物车 立即购买",
+        "cta_size": 58,
+        "price_size": 72,
+        "small_size": 32
+      }
+    },
+    {
+      "type": "outro",
+      "duration": 3.0,
+      "defaults": {
+        "bg_top": [8, 12, 30],
+        "bg_bottom": [4, 6, 18],
+        "brand": "品牌名称",
+        "info": "扫码了解更多",
+        "brand_size": 68,
+        "info_size": 36
+      }
+    }
+  ]
+}

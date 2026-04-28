@@ -1,0 +1,87 @@
+{
+  "name": "Daily Necessities",
+  "description": "Lifestyle products: cleaning tools, kitchen gadgets, home organization. Focused on demonstrating real-life usefulness.",
+  "version": "1.0",
+  "author": "FlashAd",
+  "resolution": {"width": 1080, "height": 1920},
+  "fps": 30,
+
+  "scenes": [
+    {
+      "type": "hook",
+      "duration": 3.5,
+      "defaults": {
+        "bg_top": [40, 30, 20],
+        "bg_bottom": [80, 50, 30],
+        "question": "还在用手解决这个问题？",
+        "subtitle": "一个神器，帮你省下80%的时间",
+        "hint": "几万人已经入手了",
+        "question_size": 64,
+        "sub_size": 38,
+        "hint_size": 48
+      }
+    },
+    {
+      "type": "product",
+      "duration": 6.0,
+      "defaults": {
+        "bg_top": [35, 40, 30],
+        "bg_bottom": [20, 25, 20],
+        "name": "产品名称",
+        "tagline": "简单好用 · 告别繁琐",
+        "features": [
+          "3秒搞定 · 省时省力",
+          "不伤材质 · 安全温和",
+          "可重复使用 · 经济实惠"
+        ],
+        "name_size": 62,
+        "tag_size": 36,
+        "feat_size": 30
+      }
+    },
+    {
+      "type": "benefits",
+      "duration": 6.5,
+      "defaults": {
+        "bg_top": [60, 45, 30],
+        "bg_bottom": [40, 30, 20],
+        "title": "为什么这么多人买了又买？",
+        "cards": [
+          {"title": "省时", "desc": "以前花半小时的事，现在不到一分钟搞定"},
+          {"title": "省力", "desc": "轻轻一按/一抹就完成，老人小孩都能用"},
+          {"title": "省钱", "desc": "一次购买长期使用，比一次性方案便宜太多"}
+        ],
+        "title_size": 48,
+        "card_title_size": 42,
+        "card_body_size": 32
+      }
+    },
+    {
+      "type": "cta",
+      "duration": 5.5,
+      "defaults": {
+        "bg_top": [40, 25, 15],
+        "bg_bottom": [20, 12, 8],
+        "badge": "爆款返场",
+        "original_price": "¥59.9",
+        "price": "¥29.9",
+        "cta": "点击购物车 马上入手",
+        "cta_size": 58,
+        "price_size": 72,
+        "small_size": 32
+      }
+    },
+    {
+      "type": "outro",
+      "duration": 2.5,
+      "defaults": {
+        "bg_top": [30, 20, 15],
+        "bg_bottom": [15, 10, 8],
+        "brand": "品牌名称",
+        "info": "七天无理由 · 放心购买",
+        "brand_size": 64,
+        "info_size": 34
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashad"
+version = "0.1.0"
+description = "AI-powered e-commerce short video generator. Input product image + text, output polished 30s promo video."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "FlashAd Contributors"}
+]
+keywords = ["video", "ecommerce", "advertising", "shopping", "ai", "ffmpeg"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=11.0",
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "moviepy>=2.0",
+]
+
+[project.scripts]
+flashad = "flashad.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/flashad-dev/flashad"
+Repository = "https://github.com/flashad-dev/flashad.git"
+Issues = "https://github.com/flashad-dev/flashad/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
